@@ -1,0 +1,35 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "popup.html"
+        ],
+        "createdAt": "2026-12-11T09:39:16.328Z",
+        "reason": "user confirmed: user explicitly selected Ink & Seal Desk Pad (#F7F5EE warm uncoated paper)"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "focusgrotesk",
+        "files": [
+          "content.js"
+        ],
+        "createdAt": "2026-12-11T09:45:24.885Z",
+        "reason": "Shadow DOM alias for self-hosted Schibsted Grotesk (.woff2) to prevent host-page @font-face collision"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "focusmono",
+        "files": [
+          "content.js"
+        ],
+        "createdAt": "2026-12-11T09:45:24.900Z",
+        "reason": "Shadow DOM alias for self-hosted JetBrains Mono (.woff2) to prevent host-page @font-face collision"
+      }
+    ]
+  }
+}

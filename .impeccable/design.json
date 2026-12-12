@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-11T09:42:00Z",
+  "title": "Design System: Focus Mode",
+  "extensions": {
+    "colorMeta": {
+      "iron-gall-indigo": {
+        "role": "primary",
+        "displayName": "Iron-Gall Indigo",
+        "canonical": "oklch(28.9% 0.062 263.9)",
+        "tonalRamp": [
+          "oklch(18% 0.022 263.9)",
+          "oklch(28% 0.04 263.9)",
+          "oklch(40% 0.062 263.9)",
+          "oklch(52% 0.062 263.9)",
+          "oklch(64% 0.062 263.9)",
+          "oklch(76% 0.062 263.9)",
+          "oklch(86% 0.04 263.9)",
+          "oklch(95% 0.022 263.9)"
+        ]
+      },
+      "iron-gall-indigo-deep": {
+        "role": "primary",
+        "displayName": "Iron-Gall Indigo Deep",
+        "canonical": "oklch(22.9% 0.048 263.7)",
+        "tonalRamp": [
+          "oklch(18% 0.017 263.7)",
+          "oklch(28% 0.031 263.7)",
+          "oklch(40% 0.048 263.7)",
+          "oklch(52% 0.048 263.7)",
+          "oklch(64% 0.048 263.7)",
+          "oklch(76% 0.048 263.7)",
+          "oklch(86% 0.031 263.7)",
+          "oklch(95% 0.017 263.7)"
+        ]
+      },
+      "cinnabar-seal": {
+        "role": "secondary",
+        "displayName": "Cinnabar Seal",
+        "canonical": "oklch(56.2% 0.178 31.0)",
+        "tonalRamp": [
+          "oklch(18% 0.062 31.0)",
+          "oklch(28% 0.116 31.0)",
+          "oklch(40% 0.178 31.0)",
+          "oklch(52% 0.178 31.0)",
+          "oklch(64% 0.178 31.0)",
+          "oklch(76% 0.178 31.0)",
+          "oklch(86% 0.116 31.0)",
+          "oklch(95% 0.062 31.0)"
+        ]
+      },
+      "cinnabar-seal-hover": {
+        "role": "secondary",
+        "displayName": "Cinnabar Seal Hover",
+        "canonical": "oklch(50.0% 0.161 31.1)",
+        "tonalRamp": [
+          "oklch(18% 0.056 31.1)",
+          "oklch(28% 0.105 31.1)",
+          "oklch(40% 0.161 31.1)",
+          "oklch(52% 0.161 31.1)",
+          "oklch(64% 0.161 31.1)",
+          "oklch(76% 0.161 31.1)",
+          "oklch(86% 0.105 31.1)",
+          "oklch(95% 0.056 31.1)"
+        ]
+      },
+      "sage-seal": {
+        "role": "tertiary",
+        "displayName": "Sage Seal",
+        "canonical": "oklch(49.2% 0.078 165.3)",
+        "tonalRamp": [
+          "oklch(18% 0.027 165.3)",
+          "oklch(28% 0.051 165.3)",
+          "oklch(40% 0.078 165.3)",
+          "oklch(52% 0.078 165.3)",
+          "oklch(64% 0.078 165.3)",
+          "oklch(76% 0.078 165.3)",
+          "oklch(86% 0.051 165.3)",
+          "oklch(95% 0.027 165.3)"
+        ]
+      },
+      "validation-error": {
+        "role": "secondary",
+        "displayName": "Validation Error",
+        "canonical": "oklch(46.7% 0.154 30.8)",
+        "tonalRamp": [
+          "oklch(18% 0.054 30.8)",
+          "oklch(28% 0.1 30.8)",
+          "oklch(40% 0.154 30.8)",
+          "oklch(52% 0.154 30.8)",
+          "oklch(64% 0.154 30.8)",
+          "oklch(76% 0.154 30.8)",
+          "oklch(86% 0.1 30.8)",
+          "oklch(95% 0.054 30.8)"
+        ]
+      },
+      "uncoated-paper": {
+        "role": "neutral",
+        "displayName": "Uncoated Paper",
+        "canonical": "oklch(97.0% 0.01 93.6)",
+        "tonalRamp": [
+          "oklch(18% 0.003 93.6)",
+          "oklch(28% 0.007 93.6)",
+          "oklch(40% 0.01 93.6)",
+          "oklch(52% 0.01 93.6)",
+          "oklch(64% 0.01 93.6)",
+          "oklch(76% 0.01 93.6)",
+          "oklch(86% 0.007 93.6)",
+          "oklch(95% 0.003 93.6)"
+        ]
+      },
+      "desk-stock": {
+        "role": "neutral",
+        "displayName": "Desk Stock",
+        "canonical": "oklch(90.9% 0.018 92.7)",
+        "tonalRamp": [
+          "oklch(18% 0.006 92.7)",
+          "oklch(28% 0.012 92.7)",
+          "oklch(40% 0.018 92.7)",
+          "oklch(52% 0.018 92.7)",
+          "oklch(64% 0.018 92.7)",
+          "oklch(76% 0.018 92.7)",
+          "oklch(86% 0.012 92.7)",
+          "oklch(95% 0.006 92.7)"
+        ]
+      },
+      "card-linen": {
+        "role": "neutral",
+        "displayName": "Card Linen",
+        "canonical": "oklch(94.3% 0.014 93.0)",
+        "tonalRamp": [
+          "oklch(18% 0.005 93.0)",
+          "oklch(28% 0.009 93.0)",
+          "oklch(40% 0.014 93.0)",
+          "oklch(52% 0.014 93.0)",
+          "oklch(64% 0.014 93.0)",
+          "oklch(76% 0.014 93.0)",
+          "oklch(86% 0.009 93.0)",
+          "oklch(95% 0.005 93.0)"
+        ]
+      },
+      "crisp-paper": {
+        "role": "neutral",
+        "displayName": "Crisp Paper",
+        "canonical": "oklch(99.4% 0.006 84.6)",
+        "tonalRamp": [
+          "oklch(18% 0.002 84.6)",
+          "oklch(28% 0.004 84.6)",
+          "oklch(40% 0.006 84.6)",
+          "oklch(52% 0.006 84.6)",
+          "oklch(64% 0.006 84.6)",
+          "oklch(76% 0.006 84.6)",
+          "oklch(86% 0.004 84.6)",
+          "oklch(95% 0.002 84.6)"
+        ]
+      },
+      "sumi-ink": {
+        "role": "neutral",
+        "displayName": "Sumi Ink",
+        "canonical": "oklch(24.0% 0.005 174.0)",
+        "tonalRamp": [
+          "oklch(18% 0.002 174.0)",
+          "oklch(28% 0.003 174.0)",
+          "oklch(40% 0.005 174.0)",
+          "oklch(52% 0.005 174.0)",
+          "oklch(64% 0.005 174.0)",
+          "oklch(76% 0.005 174.0)",
+          "oklch(86% 0.003 174.0)",
+          "oklch(95% 0.002 174.0)"
+        ]
+      },
+      "graphite-ink": {
+        "role": "neutral",
+        "displayName": "Graphite Ink",
+        "canonical": "oklch(43.7% 0.007 170.1)",
+        "tonalRamp": [
+          "oklch(18% 0.002 170.1)",
+          "oklch(28% 0.005 170.1)",
+          "oklch(40% 0.007 170.1)",
+          "oklch(52% 0.007 170.1)",
+          "oklch(64% 0.007 170.1)",
+          "oklch(76% 0.007 170.1)",
+          "oklch(86% 0.005 170.1)",
+          "oklch(95% 0.002 170.1)"
+        ]
+      },
+      "slate-muted": {
+        "role": "neutral",
+        "displayName": "Slate Muted",
+        "canonical": "oklch(50.5% 0.008 159.9)",
+        "tonalRamp": [
+          "oklch(18% 0.003 159.9)",
+          "oklch(28% 0.005 159.9)",
+          "oklch(40% 0.008 159.9)",
+          "oklch(52% 0.008 159.9)",
+          "oklch(64% 0.008 159.9)",
+          "oklch(76% 0.008 159.9)",
+          "oklch(86% 0.005 159.9)",
+          "oklch(95% 0.003 159.9)"
+        ]
+      },
+      "hairline-rule": {
+        "role": "neutral",
+        "displayName": "Hairline Rule",
+        "canonical": "oklch(83.7% 0.022 88.7)",
+        "tonalRamp": [
+          "oklch(18% 0.008 88.7)",
+          "oklch(28% 0.014 88.7)",
+          "oklch(40% 0.022 88.7)",
+          "oklch(52% 0.022 88.7)",
+          "oklch(64% 0.022 88.7)",
+          "oklch(76% 0.022 88.7)",
+          "oklch(86% 0.014 88.7)",
+          "oklch(95% 0.008 88.7)"
+        ]
+      },
+      "hairline-soft": {
+        "role": "neutral",
+        "displayName": "Hairline Soft",
+        "canonical": "oklch(89.2% 0.016 86.4)",
+        "tonalRamp": [
+          "oklch(18% 0.006 86.4)",
+          "oklch(28% 0.01 86.4)",
+          "oklch(40% 0.016 86.4)",
+          "oklch(52% 0.016 86.4)",
+          "oklch(64% 0.016 86.4)",
+          "oklch(76% 0.016 86.4)",
+          "oklch(86% 0.01 86.4)",
+          "oklch(95% 0.006 86.4)"
+        ]
+      },
+      "input-border": {
+        "role": "neutral",
+        "displayName": "Input Border",
+        "canonical": "oklch(76.4% 0.025 90.8)",
+        "tonalRamp": [
+          "oklch(18% 0.009 90.8)",
+          "oklch(28% 0.016 90.8)",
+          "oklch(40% 0.025 90.8)",
+          "oklch(52% 0.025 90.8)",
+          "oklch(64% 0.025 90.8)",
+          "oklch(76% 0.025 90.8)",
+          "oklch(86% 0.016 90.8)",
+          "oklch(95% 0.009 90.8)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Overlay Display",
+        "purpose": "In-page Shadow DOM modal dialog headline ('Focus Mode is On')."
+      },
+      "headline": {
+        "displayName": "Setup Headline",
+        "purpose": "First-run Master Key onboarding heading."
+      },
+      "title": {
+        "displayName": "Shell Brand Title",
+        "purpose": "Indigo header wordmark ('Focus Mode')."
+      },
+      "body": {
+        "displayName": "Body Copy",
+        "purpose": "Base UI prose, descriptions, and form copy."
+      },
+      "label": {
+        "displayName": "Section Label",
+        "purpose": "Uppercase tracked section headings ('Blocked Sites', 'Session Status')."
+      },
+      "timer": {
+        "displayName": "Tabular Countdown",
+        "purpose": "Zero-jitter MM:SS timer, 'Off', '00:00', and 'Until Off' readouts."
+      },
+      "mono": {
+        "displayName": "Monospace Data",
+        "purpose": "Domain rows, status seals, duration cells, and numeric count badges."
+      }
+    },
+    "shadows": [
+      {
+        "name": "switch-thumb-lift",
+        "value": "0 1px 3px rgba(0, 0, 0, 0.18)",
+        "purpose": "Micro tactile lift for the sliding thumb inside the Focus Mode switch."
+      },
+      {
+        "name": "key-gate-elevation",
+        "value": "0 8px 20px rgba(27, 42, 74, 0.12)",
+        "purpose": "Indigo-tinted shadow lifting the inline Master Key verification drawer over the resting sheet."
+      },
+      {
+        "name": "overlay-modal-elevation",
+        "value": "0 24px 60px rgba(10, 15, 28, 0.48)",
+        "purpose": "Deep structural elevation anchoring the 440px in-page blocker dialog over blurred site backdrops."
+      }
+    ],
+    "motion": [
+      {
+        "name": "control-transition",
+        "value": "120ms ease",
+        "purpose": "Crisp color and border transitions on buttons, duration cells (110ms), and switches (140ms)."
+      },
+      {
+        "name": "switch-slide-ease",
+        "value": "150ms cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Decisive deceleration curve for the Focus switch thumb translation."
+      },
+      {
+        "name": "overlay-enter",
+        "value": "180ms cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Entrance motion (translateY(8px) scale(0.985) to rest) for the in-page Shadow DOM modal."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "popup-width",
+        "value": "400px"
+      },
+      {
+        "name": "overlay-dialog-max",
+        "value": "440px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary action button in iron-gall indigo for saving keys, adding sites, and closing blocked tabs.",
+      "html": "<button type=\"button\" class=\"ds-btn ds-btn-primary\">Add Site</button>",
+      "css": ".ds-btn { appearance: none; border: 1px solid transparent; padding: 9px 14px; font-family: \"Schibsted Grotesk\", -apple-system, sans-serif; font-size: 13px; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; border-radius: 0; transition: background-color 120ms ease, border-color 120ms ease, color 120ms ease; } .ds-btn-primary { background: #1B2A4A; color: #F7F5EE; } .ds-btn-primary:hover { background: #111C33; } .ds-btn-primary:focus-visible { outline: 2px solid #C83E2B; outline-offset: 2px; }"
+    },
+    {
+      "name": "Danger Button",
+      "kind": "button",
+      "refersTo": "button-danger",
+      "description": "Cinnabar stamp action reserved for Master Key early lock overrides and destructive removals.",
+      "html": "<button type=\"button\" class=\"ds-btn ds-btn-danger\">Master Key Off</button>",
+      "css": ".ds-btn { appearance: none; border: 1px solid transparent; padding: 6px 10px; font-family: \"Schibsted Grotesk\", -apple-system, sans-serif; font-size: 12px; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; border-radius: 0; transition: background-color 120ms ease; } .ds-btn-danger { background: #C83E2B; color: #FFFDF9; } .ds-btn-danger:hover { background: #AC3221; } .ds-btn-danger:focus-visible { outline: 2px solid #C83E2B; outline-offset: 2px; }"
+    },
+    {
+      "name": "Status Seals (Locked & Expired Hold)",
+      "kind": "custom",
+      "refersTo": "status-seal-locked",
+      "description": "Monospace header commitment stamps distinguishing active cinnabar lock from sage post-expiry hold.",
+      "html": "<div class=\"ds-seal-row\"><span class=\"ds-seal ds-seal-locked\">LOCKED · 24:18</span><span class=\"ds-seal ds-seal-ready\">DONE · ON</span></div>",
+      "css": ".ds-seal-row { display: inline-flex; gap: 8px; } .ds-seal { font-family: \"JetBrains Mono\", ui-monospace, monospace; font-size: 11px; font-weight: 600; letter-spacing: 0.04em; padding: 4px 9px; font-variant-numeric: tabular-nums; border: 1px solid transparent; border-radius: 0; } .ds-seal-locked { background: #C83E2B; border-color: #C83E2B; color: #FFFDF9; } .ds-seal-ready { background: #2E6F56; border-color: #2E6F56; color: #FFFDF9; }"
+    },
+    {
+      "name": "Focus Commitment Switch",
+      "kind": "custom",
+      "refersTo": "desk-card",
+      "description": "Square-tracked Focus toggle displaying lock state and cinnabar padlock thumb when a timed session is locked.",
+      "html": "<button type=\"button\" class=\"ds-focus-switch is-locked\" aria-checked=\"true\"><span class=\"ds-switch-track\"><span class=\"ds-switch-thumb\"><svg width=\"11\" height=\"11\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" aria-hidden=\"true\"><rect x=\"4\" y=\"11\" width=\"16\" height=\"10\"/><path d=\"M8 11V7a4 4 0 0 1 8 0v4\"/></svg></span></span><span class=\"ds-switch-label\">LOCKED</span></button>",
+      "css": ".ds-focus-switch { appearance: none; background: #FFFDF9; border: 1px solid #C83E2B; padding: 5px 10px 5px 6px; display: inline-flex; align-items: center; gap: 8px; cursor: pointer; border-radius: 0; transition: border-color 140ms ease; } .ds-focus-switch:hover { border-color: #1B2A4A; } .ds-focus-switch:focus-visible { outline: 2px solid #C83E2B; outline-offset: 2px; } .ds-switch-track { width: 38px; height: 22px; background: #C83E2B; display: inline-flex; align-items: center; padding: 2px; } .ds-switch-thumb { width: 18px; height: 18px; background: #FFFDF9; color: #C83E2B; display: inline-flex; align-items: center; justify-content: center; transform: translateX(16px); box-shadow: 0 1px 3px rgba(0, 0, 0, 0.18); transition: transform 150ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-switch-label { font-family: \"JetBrains Mono\", ui-monospace, monospace; font-size: 11px; font-weight: 600; letter-spacing: 0.04em; color: #1D201F; }"
+    },
+    {
+      "name": "Duration Preset Grid",
+      "kind": "custom",
+      "refersTo": "desk-card",
+      "description": "Four-column hairline-divided cell grid for choosing timed commitments or indefinite Until Off mode.",
+      "html": "<div class=\"ds-duration-grid\"><button type=\"button\" class=\"ds-dur-cell\" aria-pressed=\"false\">15m</button><button type=\"button\" class=\"ds-dur-cell\" aria-pressed=\"true\">30m</button><button type=\"button\" class=\"ds-dur-cell\" aria-pressed=\"false\">1h</button><button type=\"button\" class=\"ds-dur-cell\" aria-pressed=\"false\">Until Off</button></div>",
+      "css": ".ds-duration-grid { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid #CFC9BA; background: #F7F5EE; width: 336px; } .ds-dur-cell { appearance: none; border: none; border-right: 1px solid #CFC9BA; background: transparent; color: #1D201F; font-family: \"JetBrains Mono\", ui-monospace, monospace; font-size: 12px; font-weight: 500; padding: 6px 4px; cursor: pointer; border-radius: 0; transition: background-color 110ms ease, color 110ms ease; } .ds-dur-cell:last-child { border-right: none; } .ds-dur-cell:hover { background: #FFFDF9; } .ds-dur-cell[aria-pressed=\"true\"] { background: #1B2A4A; color: #F7F5EE; font-weight: 600; } .ds-dur-cell:focus-visible { outline: 2px solid #C83E2B; outline-offset: -2px; }"
+    },
+    {
+      "name": "Text Input Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Crisp-paper input with #B8B2A1 hairline border, cinnabar caret, and 2px cinnabar focus outline.",
+      "html": "<input type=\"text\" class=\"ds-input\" placeholder=\"Add domain (e.g. youtube.com)\" />",
+      "css": ".ds-input { width: 100%; padding: 8px 10px; border: 1px solid #B8B2A1; background: #FFFDF9; color: #1D201F; caret-color: #C83E2B; font-family: \"JetBrains Mono\", ui-monospace, monospace; font-size: 12.5px; border-radius: 0; } .ds-input::placeholder { color: #616663; opacity: 1; } .ds-input:focus-visible { outline: 2px solid #C83E2B; outline-offset: 2px; }"
+    },
+    {
+      "name": "Blocked Site Row",
+      "kind": "card",
+      "refersTo": "desk-card",
+      "description": "Ledger-style domain row pairing a monospace hostname with a Master Key-gated Remove button.",
+      "html": "<div class=\"ds-site-row\"><span class=\"ds-site-domain\">x.com</span><button type=\"button\" class=\"ds-remove-btn\"><svg width=\"11\" height=\"11\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><rect x=\"4\" y=\"11\" width=\"16\" height=\"10\"/><path d=\"M8 11V7a4 4 0 0 1 8 0v4\"/></svg><span>Remove</span></button></div>",
+      "css": ".ds-site-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 6px 2px; border-bottom: 1px solid #E0DBD0; background: #F7F5EE; width: 364px; } .ds-site-domain { font-family: \"JetBrains Mono\", ui-monospace, monospace; font-size: 13px; font-weight: 500; color: #1D201F; } .ds-remove-btn { appearance: none; background: #EFECE2; border: 1px solid #CFC9BA; color: #4E5351; font-family: \"Schibsted Grotesk\", -apple-system, sans-serif; font-size: 12px; font-weight: 600; padding: 4px 9px; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; border-radius: 0; } .ds-remove-btn:hover { border-color: #C83E2B; color: #C83E2B; background: #FFFDF9; } .ds-remove-btn:focus-visible { outline: 2px solid #C83E2B; outline-offset: 2px; }"
+    },
+    {
+      "name": "In-Page Blocker Modal Card",
+      "kind": "card",
+      "refersTo": "desk-card",
+      "description": "Shadow DOM blocker dialog framed in 2px indigo with status seal, domain pill, and escape controls.",
+      "html": "<div class=\"ds-modal\"><div class=\"ds-modal-header\"><div class=\"ds-modal-brand\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"square\" stroke-linejoin=\"miter\" aria-hidden=\"true\"><path d=\"M12 2L4 5.5V11.5C4 16.8 7.4 21.4 12 23C16.6 21.4 20 16.8 20 11.5V5.5L12 2Z\"/><circle cx=\"12\" cy=\"11.5\" r=\"2.5\"/></svg><span>Focus Mode</span></div><span class=\"ds-modal-seal\">LOCKED · 14:52</span></div><div class=\"ds-modal-body\"><h2 class=\"ds-modal-title\">Focus Mode is On</h2><p class=\"ds-modal-sub\">Access to <span class=\"ds-domain-pill\">x.com</span> is paused while Focus Mode is active.</p></div></div>",
+      "css": ".ds-modal { width: 100%; max-width: 440px; background: #F7F5EE; border: 2px solid #1B2A4A; box-shadow: 0 24px 60px rgba(10, 15, 28, 0.48); color: #1D201F; font-family: \"Schibsted Grotesk\", -apple-system, sans-serif; border-radius: 0; } .ds-modal-header { background: #1B2A4A; color: #F7F5EE; padding: 15px 20px; display: flex; align-items: center; justify-content: space-between; border-bottom: 2px solid #111C33; } .ds-modal-brand { display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 700; letter-spacing: -0.015em; } .ds-modal-seal { font-family: \"JetBrains Mono\", ui-monospace, monospace; font-size: 11px; font-weight: 600; letter-spacing: 0.04em; padding: 4px 9px; background: #C83E2B; color: #FFFDF9; font-variant-numeric: tabular-nums; } .ds-modal-body { padding: 22px 22px 20px; } .ds-modal-title { margin: 0; font-size: 24px; font-weight: 700; line-height: 1.15; letter-spacing: -0.025em; color: #1B2A4A; } .ds-modal-sub { margin: 6px 0 0; font-size: 14px; line-height: 1.5; color: #464B49; } .ds-domain-pill { display: inline-block; font-family: \"JetBrains Mono\", ui-monospace, monospace; font-size: 13px; font-weight: 600; color: #C83E2B; background: #EFECE2; border: 1px solid #D3CEC0; padding: 2px 7px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Ink & Seal Desk Pad",
+    "overview": "Focus Mode is designed as a Japanese stationery desk pad rendered for Chrome's Manifest V3 runtime (`Ink & Seal Desk Pad`, candidate 4 of 7, `seed:ae12a1dcf37976fc`). Across both the 400px toolbar popup (`popup.html`) and the in-page Shadow DOM blocker overlay (`content.js`), the interface rejects dark cyber-lockers, neon productivity tropes, and rounded SaaS cards in favor of warm uncoated paper stock, crisp `0px` right-angle geometry, iron-gall indigo shell framing, and hairline rules.\n\nThe aesthetic serves commitment honesty. Starting Focus Mode is immediate and calm; modifying blocked rules or breaking a timed lock demands the Master Key inside an elevated indigo-bordered drawer. Once a session is locked or a domain is intercepted, cinnabar stamp ink (`#C83E2B`) announces the active boundary, shifting unmistakably to sage ink (`#2E6F56`) only when a timer completes and awaits manual release (`DONE · ON`).",
+    "keyCharacteristics": [
+      "Warm Paper Stratification: Four stepped paper neutrals (`desk-stock` → `uncoated-paper` → `card-linen` → `crisp-paper`) separate structural layers without heavy drop shadows.",
+      "Crisp 0px Desk-Pad Geometry: Every card, input, button, switch, duration cell, seal badge, and modal frame uses sharp `0px` corners.",
+      "Strict Semantic Stamp Inks: Iron-gall indigo handles authority and primary navigation; cinnabar red is reserved exclusively for active locks, blocks, focus rings, and destructive overrides; sage green signals expired-timer hold state and confirmation banners.",
+      "Self-Hosted Tabular Typography: Bundled `Schibsted Grotesk` and `JetBrains Mono` (`assets/fonts/*.woff2`) run completely offline in both the popup and closed Shadow DOM overlays."
+    ],
+    "rules": [
+      {
+        "name": "The Cinnabar Reservation Rule",
+        "body": "Reserve `cinnabar-seal` exclusively for active lock/block states, Master Key override actions, destructive confirmation, and `focus-visible` outlines; never use it for resting decoration or ordinary links at rest.",
+        "section": "colors"
+      },
+      {
+        "name": "The Post-Expiry Contrast Rule",
+        "body": "When a timed lock finishes (`expiredPendingOff`), transition the seal, switch, and countdown from `cinnabar-seal` to `sage-seal` (`DONE · ON` / `00:00`) while keeping Focus Mode active—never revert to the `OFF` state automatically.",
+        "section": "colors"
+      },
+      {
+        "name": "The Zero-Jitter Tabular Rule",
+        "body": "Apply `JetBrains Mono` with `font-variant-numeric: tabular-nums` to every countdown, clock seal, count badge, and duration cell so ticking seconds never shift neighboring controls.",
+        "section": "typography"
+      },
+      {
+        "name": "The Self-Hosted MV3 Font Rule",
+        "body": "Load all fonts strictly from local `assets/fonts/*.woff2` assets (and `chrome.runtime.getURL(...)` inside `content.js` Shadow DOM as `FocusGrotesk` / `FocusMono`) with zero external font CDNs.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat-By-Default Rule",
+        "body": "Resting desk cards, domain rows, duration cells, and inputs carry zero drop shadows; convey separation with `1px` hairlines and tonal paper steps.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep every corner at `0px` (`rounded.none`) across both the popup and the Shadow DOM blocker overlay.",
+      "Do preserve the four-step warm paper hierarchy (`#E5E1D4`, `#F7F5EE`, `#EFECE2`, `#FFFDF9`) and `1px` hairline divisions instead of adding resting card shadows.",
+      "Do distinguish active locks (`#C83E2B`) from timer-expired hold state (`#2E6F56`) across header seals, timer numerals, and switch tracks.",
+      "Do gate every blocked-site edit, Master Key change, and early-lock override behind explicit Master Key verification.",
+      "Do use self-hosted `Schibsted Grotesk` and `JetBrains Mono` (`tabular-nums`) for all UI and countdown/domain surfaces."
+    ],
+    "donts": [
+      "Don't introduce rounded pills, circular toggle thumbs, or floating card drop shadows on resting panels.",
+      "Don't use `cinnabar-seal` (`#C83E2B`) for neutral accents, resting borders, or non-lock/non-destructive states.",
+      "Don't automatically switch Focus Mode to `OFF` when a timed countdown reaches `00:00`; always transition to the `DONE · ON` sage hold state until the user manually toggles off.",
+      "Don't reference external CDN fonts, external icon libraries, or un-scoped page CSS inside `content.js` Shadow DOM overlays."
+    ]
+  }
+}

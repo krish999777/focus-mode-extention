@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Focus Mode</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <svg class="brand-mark" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true">
+        <path d="M12 2L4 5.5V11.5C4 16.8 7.4 21.4 12 23C16.6 21.4 20 16.8 20 11.5V5.5L12 2Z" />
+        <circle cx="12" cy="11.5" r="2.5" />
+      </svg>
+      <span class="brand-name">Focus Mode</span>
+    </div>
+    <div class="status-seal status-seal--off" id="header-seal" aria-live="polite">OFF</div>
+  </header>
+
+  <main class="app-main">
+    <!-- First-run Master Key setup -->
+    <section class="setup-view" id="setup-view" hidden>
+      <div class="desk-card">
+        <h1 class="page-heading">Set Your Master Key</h1>
+        <p class="lead-copy">
+          Your Master Key protects blocked site settings and lets you override a locked timer early. Set it once before starting.
+        </p>
+
+        <form class="stack-form" id="setup-form" novalidate>
+          <div class="field-group">
+            <label class="field-label" for="setup-key">Master Key</label>
+            <div class="password-wrap">
+              <input
+                type="password"
+                id="setup-key"
+                class="text-input"
+                placeholder="Minimum 4 characters"
+                autocomplete="new-password"
+                required
+              />
+              <button type="button" class="eye-btn" data-toggle-password="setup-key" aria-label="Show Master Key">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="setup-key-confirm">Confirm Master Key</label>
+            <div class="password-wrap">
+              <input
+                type="password"
+                id="setup-key-confirm"
+                class="text-input"
+                placeholder="Re-enter Master Key"
+                autocomplete="new-password"
+                required
+              />
+              <button type="button" class="eye-btn" data-toggle-password="setup-key-confirm" aria-label="Show confirm Master Key">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <p class="form-error" id="setup-error" role="alert" hidden></p>
+
+          <button type="submit" class="btn btn-primary btn-full">Save Master Key &amp; Continue</button>
+        </form>
+      </div>
+
+      <div class="defaults-preview">
+        <div class="section-header-row">
+          <h2 class="section-title">Pre-configured Blocked Sites</h2>
+        </div>
+        <p class="muted-note">You can add or remove sites anytime using your Master Key.</p>
+        <div class="chip-row" id="setup-default-sites"></div>
+      </div>
+    </section>
+
+    <!-- Main Control Sheet -->
+    <section class="main-view" id="main-view" hidden>
+      <div class="feedback-banner" id="feedback-banner" role="status" hidden></div>
+
+      <!-- Session Control Card -->
+      <section class="desk-card session-card" aria-label="Focus Mode Control">
+        <div class="session-top">
+          <div class="session-readout">
+            <div class="timer-display" id="timer-display">Off</div>
+            <p class="session-sub" id="session-sub">Choose a duration and toggle on.</p>
+          </div>
+          <button
+            type="button"
+            class="focus-switch"
+            id="focus-toggle-btn"
+            role="switch"
+            aria-checked="false"
+            aria-label="Toggle Focus Mode"
+          >
+            <span class="switch-track">
+              <span class="switch-thumb">
+                <svg class="switch-lock-icon" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <rect x="4" y="11" width="16" height="10" />
+                  <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+                </svg>
+              </span>
+            </span>
+            <span class="switch-label" id="switch-label">OFF</span>
+          </button>
+        </div>
+
+        <!-- Duration Picker (interactive when Focus Mode is off) -->
+        <div class="duration-section" id="duration-section">
+          <div class="duration-grid" role="group" aria-label="Focus duration">
+            <button type="button" class="dur-cell" data-duration="15" aria-pressed="false">15m</button>
+            <button type="button" class="dur-cell" data-duration="30" aria-pressed="true">30m</button>
+            <button type="button" class="dur-cell" data-duration="60" aria-pressed="false">1h</button>
+            <button type="button" class="dur-cell" data-duration="until_off" aria-pressed="false">Until Off</button>
+          </div>
+          <div class="custom-duration-row">
+            <button type="button" class="dur-custom-toggle" id="custom-duration-btn" aria-pressed="false">
+              Custom timer
+            </button>
+            <div class="custom-minutes-wrap" id="custom-minutes-wrap" hidden>
+              <input
+                type="number"
+                id="custom-minutes-input"
+                class="text-input custom-min-input"
+                min="1"
+                max="1440"
+                value="45"
+                aria-label="Custom duration in minutes"
+              />
+              <span class="unit-label">min</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Early Master Key Override (shown only while timed lock is active) -->
+        <div class="early-override-bar" id="early-override-bar" hidden>
+          <span class="override-hint">Timer locked. Need to stop early?</span>
+          <button type="button" class="btn btn-danger btn-sm" id="early-unlock-btn">
+            Master Key Off
+          </button>
+        </div>
+
+        <p class="lock-rule-note" id="lock-rule-note">
+          Timed sessions lock normal turn-off until complete, then stay on until you turn them off.
+        </p>
+      </section>
+
+      <!-- Inline Master Key Verification Drawer -->
+      <section class="key-gate-panel" id="key-gate-panel" aria-live="polite" hidden>
+        <div class="key-gate-head">
+          <div class="key-gate-title-wrap">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="4" y="11" width="16" height="10" />
+              <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+            </svg>
+            <span class="key-gate-title" id="key-gate-title">Master Key Required</span>
+          </div>
+          <button type="button" class="icon-close-btn" id="key-gate-cancel" aria-label="Cancel verification">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M18 6L6 18M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+        <p class="key-gate-desc" id="key-gate-desc"></p>
+        <form class="key-gate-form" id="key-gate-form" novalidate>
+          <div class="key-gate-row">
+            <input
+              type="password"
+              id="key-gate-input"
+              class="text-input"
+              placeholder="Enter Master Key"
+              autocomplete="current-password"
+              required
+            />
+            <button type="submit" class="btn btn-primary" id="key-gate-submit">Confirm</button>
+          </div>
+          <p class="form-error" id="key-gate-error" role="alert" hidden></p>
+        </form>
+      </section>
+
+      <!-- Blocked Sites Management -->
+      <section class="sites-section" aria-label="Blocked Websites">
+        <div class="section-header-row">
+          <div class="section-title-group">
+            <h2 class="section-title">Blocked Sites</h2>
+            <span class="count-badge" id="sites-count">0</span>
+          </div>
+          <span class="key-required-tag">
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <rect x="4" y="11" width="16" height="10" />
+              <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+            </svg>
+            Master Key to edit
+          </span>
+        </div>
+
+        <button type="button" class="quick-tab-btn" id="quick-block-tab-btn" hidden>
+          <span id="quick-block-tab-label">Block current tab</span>
+          <span class="quick-tab-action">+ Add</span>
+        </button>
+
+        <div class="site-list" id="site-list"></div>
+        <p class="empty-sites" id="empty-sites" hidden>
+          No sites blocked yet. Add a domain below using your Master Key.
+        </p>
+
+        <form class="add-site-form" id="add-site-form" novalidate>
+          <input
+            type="text"
+            id="add-site-input"
+            class="text-input mono-input"
+            placeholder="Add domain (e.g. youtube.com)"
+            aria-label="Website domain to block"
+            autocomplete="off"
+            spellcheck="false"
+          />
+          <button type="submit" class="btn btn-primary">Add Site</button>
+        </form>
+        <p class="form-error" id="add-site-error" role="alert" hidden></p>
+      </section>
+
+      <!-- Footer & Change Master Key -->
+      <section class="desk-card change-key-panel" id="change-key-panel" hidden>
+        <div class="key-gate-head">
+          <span class="key-gate-title">Update Master Key</span>
+          <button type="button" class="icon-close-btn" id="close-change-key-btn" aria-label="Close Change Master Key">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M18 6L6 18M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+        <form class="stack-form" id="change-key-form" novalidate>
+          <input
+            type="password"
+            id="current-master-key"
+            class="text-input"
+            placeholder="Current Master Key"
+            autocomplete="current-password"
+            required
+          />
+          <input
+            type="password"
+            id="new-master-key"
+            class="text-input"
+            placeholder="New Master Key (min 4 chars)"
+            autocomplete="new-password"
+            required
+          />
+          <input
+            type="password"
+            id="confirm-new-master-key"
+            class="text-input"
+            placeholder="Confirm new Master Key"
+            autocomplete="new-password"
+            required
+          />
+          <p class="form-error" id="change-key-error" role="alert" hidden></p>
+          <button type="submit" class="btn btn-primary btn-full">Update Master Key</button>
+        </form>
+      </section>
+
+      <footer class="app-footer">
+        <button type="button" class="footer-link-btn" id="open-change-key-btn">
+          Change Master Key
+        </button>
+        <span class="footer-meta">Salted Hash · Local</span>
+      </footer>
+    </section>
+  </main>
+
+  <script src="shared/domains.js"></script>
+  <script src="shared/storage.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

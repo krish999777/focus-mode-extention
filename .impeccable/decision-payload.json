@@ -1,0 +1,167 @@
+{
+  "title": "Choose the visual direction for Focus Mode",
+  "question": "The roll assigned Ink & Seal Desk Pad. Keep it, pick an alternate, or re-roll.",
+  "options": [
+    {
+      "id": "assigned",
+      "kind": "assigned",
+      "kicker": "THE ROLL",
+      "label": "Ink & Seal Desk Pad",
+      "lineage": "Japanese stationery desk pads & iron-gall stamp ink",
+      "thesis": "An indigo-headed control sheet on warm paper stock where active locks seal in cinnabar red.",
+      "palette": ["#1B2A4A", "#F7F5EE", "#E5E1D4", "#C83E2B", "#2E6F56"],
+      "materials": ["uncoated desk stock", "cinnabar stamp ink", "hairline rules"],
+      "viewport": "A 400px extension popup led by an indigo status header, single Focus Mode toggle, preset duration grid, and Master Key-gated site list.",
+      "risk": "Can feel overly bookish if spacing softens or the cinnabar lock state lacks urgency.",
+      "raised": [
+        {
+          "from": "challenger-split-flap",
+          "raise": "Strict tabular countdown numerals with unmistakable locked vs. post-expiry hold state contrast."
+        },
+        {
+          "from": "challenger-cassette",
+          "raise": "Hard separation between session control and Master Key-locked site rules."
+        },
+        {
+          "from": "challenger-orienteering",
+          "raise": "Cinnabar vermilion is reserved exclusively for active locks and blocked site warnings."
+        },
+        {
+          "from": "challenger-crouwel",
+          "raise": "Uniform cell-aligned duration grid so 15m, 30m, 1h, and Forever align cleanly."
+        },
+        {
+          "from": "challenger-character-catalog",
+          "raise": "Crisp per-domain row identity with explicit lock and remove affordances."
+        }
+      ],
+      "html": ".impeccable/mocks/decision/assigned.html",
+      "htmlFrame": "400x600",
+      "comp": ".impeccable/mocks/decision/assigned.png"
+    },
+    {
+      "id": "model-pick",
+      "kind": "pick",
+      "kicker": "IMPECCABLE’S PICK",
+      "label": "Reading Room Reserve",
+      "lineage": "Archival reading room slips & brass desk lamps",
+      "thesis": "A calm study-green shell over cream paper with crisp tabular timers and crimson lock seals.",
+      "palette": ["#1F3A2E", "#FAF8F4", "#ECE7DC", "#B43B2A", "#2C5E49"],
+      "materials": ["archival paper", "deep forest shell", "crimson seal"],
+      "viewport": "A 400px popup anchored by a deep forest header, focus toggle card, timed lock selector, and guarded domain list.",
+      "risk": "Familiar productivity-green palette that runs close to mainstream focus apps.",
+      "html": ".impeccable/mocks/decision/model-pick.html",
+      "htmlFrame": "400x600",
+      "comp": ".impeccable/mocks/decision/model-pick.png"
+    },
+    {
+      "id": "challenger-annual",
+      "kind": "challenger",
+      "catalogId": "design-annual-s-plate-section",
+      "verdict": "competitive",
+      "lineage": "Design annual plate sections on uncoated near-white stock",
+      "thesis": "A crisp near-white hairline grid with charcoal ink controls and a periwinkle active seal.",
+      "palette": ["#F5F4F6", "#16181A", "#C9C7C4", "#DCDDF3", "#B91C1C"],
+      "materials": ["uncoated white stock", "1px hairlines", "sharp ink blocks"],
+      "viewport": "A sharp hairline-ruled popup with high-contrast rectangular controls and crisp tabular timer rows.",
+      "case": "Fuses cleanly with high scanability; periwinkle seal is gentler than cinnabar for strict lock warnings.",
+      "risk": "Can read cold or clinical if hairline density overwhelms quick popup scanning.",
+      "html": ".impeccable/mocks/decision/challenger-annual.html",
+      "htmlFrame": "400x600",
+      "comp": ".impeccable/mocks/decision/challenger-annual.png",
+      "hero": "https://impeccable.style/worlds/cards/design-annual-s-plate-section-hero.webp",
+      "board": "https://impeccable.style/worlds/cards/design-annual-s-plate-section.webp"
+    },
+    {
+      "id": "challenger-split-flap",
+      "kind": "challenger",
+      "catalogId": "signals-instruments-split-flap-concourse",
+      "verdict": "declined",
+      "lineage": "Rail concourse split-flap departure boards",
+      "palette": ["#18191B", "#26282B", "#F5F5F4", "#F59E0B"],
+      "materials": ["matte black flaps", "brushed steel", "amber lamps"],
+      "viewport": "Dark departure-style countdown flaps above tabular blocked-site rows.",
+      "case": "Fuses poorly: dark concourse board feels theatrical rather than an everyday browser tool.",
+      "kept": "Strict tabular countdown numerals with unmistakable locked vs. post-expiry hold state contrast.",
+      "risk": "Heavy dark flaps reduce legibility in dense site configuration lists.",
+      "hero": "https://impeccable.style/worlds/cards/signals-instruments-split-flap-concourse-hero.webp"
+    },
+    {
+      "id": "challenger-cassette",
+      "kind": "challenger",
+      "catalogId": "vernacular-ephemera-cassette-j-card",
+      "verdict": "declined",
+      "lineage": "Hand-lettered cassette J-card tracklists",
+      "palette": ["#FFFFFF", "#1D4ED8", "#DC2626", "#6B7280"],
+      "materials": ["lined inlay stock", "ballpoint ink", "stripe accent"],
+      "viewport": "A Side A / Side B split sheet between session timer and blocked domains.",
+      "case": "Fuses poorly: cassette side-flipping obscures urgent lock and Master Key controls.",
+      "kept": "Hard separation between session control and Master Key-locked site rules.",
+      "risk": "Ruled inlay metaphor fights standard Chrome extension controls.",
+      "hero": "https://impeccable.style/worlds/cards/vernacular-ephemera-cassette-j-card-hero.webp"
+    },
+    {
+      "id": "challenger-orienteering",
+      "kind": "challenger",
+      "catalogId": "notation-diagram-systems-orienteering-map",
+      "verdict": "declined",
+      "lineage": "ISO-standard orienteering maps & control legends",
+      "palette": ["#FFFFFF", "#D97706", "#7E22CE", "#78716C"],
+      "materials": ["map stock", "contour hairlines", "purple course ink"],
+      "viewport": "Contour-backed session track with coded control rows for blocked sites.",
+      "case": "Fuses poorly: terrain colors and map legends confuse simple site blocking.",
+      "kept": "Single-color reservation for active lock states so lock status reads instantaneously.",
+      "risk": "Terrain color coding distracts from timer and Master Key status.",
+      "hero": "https://impeccable.style/worlds/cards/notation-diagram-systems-orienteering-map-hero.webp"
+    },
+    {
+      "id": "challenger-crouwel",
+      "kind": "challenger",
+      "catalogId": "crouwel-grid-specimen",
+      "verdict": "declined",
+      "lineage": "Wim Crouwel gridded typographic specimens",
+      "palette": ["#FFFFFF", "#0F172A", "#93C5FD", "#2563EB"],
+      "materials": ["visible construction grid", "saturated accent plane"],
+      "viewport": "Visible blue grid cells framing monumental timer digits and compact domain rows.",
+      "case": "Fuses poorly: monumental grid lettering crowds compact popup actions.",
+      "kept": "Uniform cell-aligned duration grid so timer presets align cleanly.",
+      "risk": "Display grid cells leave too little room for Master Key prompts.",
+      "hero": "https://impeccable.style/worlds/cards/crouwel-grid-specimen-hero.webp"
+    },
+    {
+      "id": "challenger-character-catalog",
+      "kind": "challenger",
+      "catalogId": "pop-culture-shelf-character-goods-catalog",
+      "verdict": "declined",
+      "lineage": "Character goods popularity catalog",
+      "palette": ["#FDF2F8", "#FFFFFF", "#EC4899", "#374151"],
+      "materials": ["pastel grid", "white keylines", "ribbon badges"],
+      "viewport": "Pastel tile cards for each blocked app with playful status tags.",
+      "case": "Fuses poorly: mascot catalog aesthetics undermine strict Master Key commitment.",
+      "kept": "Crisp per-domain row identity with explicit lock and remove affordances.",
+      "risk": "Playful ribbon badges soften the seriousness of the blocker.",
+      "hero": "https://impeccable.style/worlds/cards/pop-culture-shelf-character-goods-catalog-hero.webp"
+    }
+  ],
+  "reroll": {
+    "registers": ["safer", "bolder"]
+  },
+  "buildPath": {
+    "value": "code",
+    "toggle": true
+  },
+  "canon": true,
+  "canonCard": {
+    "kind": "canon",
+    "label": "The category standard",
+    "thesis": "Clean white extension popup with indigo toggle, pill presets, and standard site list.",
+    "palette": ["#FFFFFF", "#0F172A", "#2563EB", "#EF4444"],
+    "materials": ["clean white surface", "subtle card borders"],
+    "viewport": "Standard Chrome extension card layout with toggle switch, duration pills, and domain list.",
+    "risk": "Indistinguishable from every other productivity blocker on the Chrome Web Store.",
+    "html": ".impeccable/mocks/decision/canon.html",
+    "htmlFrame": "400x600",
+    "comp": ".impeccable/mocks/decision/canon.png"
+  },
+  "steer": true
+}
